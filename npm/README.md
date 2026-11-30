@@ -1,6 +1,6 @@
 # Phishing Domain Checker API
 
-Phishing Domain Checker is a phishing detection API that verifies whether a domain or URL appears in a comprehensive database of known phishing sites. Updated every 6 hours from two independent blocklists covering 570,000+ phishing domains.
+Phishing Domain Checker is a phishing detection API that verifies whether a domain or URL appears in a comprehensive database of known phishing sites. Updated every 6 hours from three independent blocklists covering about 700,000 phishing domains.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/phishingcheck.svg)](https://www.npmjs.com/package/@apiverve/phishingcheck)
 
